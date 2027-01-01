@@ -1,16 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="solarized-light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sona: Device as Code</title>
 <meta name="description" content="Open-source declarative management of iOS and iPadOS devices.">
+<link rel="stylesheet" href="https://assets.cprima.net/theme/0.1.0/theme.css">
 <style>
-  :root { color-scheme: light dark; --text: #1d2a30; --quiet: #52646c; --ground: #fbfaf7; --line: #d5d9d6; --mark: #a3341f; }
-  @media (prefers-color-scheme: dark) {
-    :root { --text: #e8ecea; --quiet: #a3b1b5; --ground: #12191c; --line: #334046; --mark: #f08a70; }
-  }
-  body { margin: 0; background: var(--ground); color: var(--text); font: 1.125rem/1.6 system-ui, sans-serif; }
+  :root { --quiet: var(--theme-quiet); --line: var(--theme-border); --mark: var(--theme-brand); }
+  body { margin: 0; font: 1.125rem/1.6 system-ui, sans-serif; }
   main { max-width: 38rem; margin: 0 auto; padding: clamp(3rem, 12vh, 8rem) 1.5rem 3rem; }
   h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 4rem); line-height: 1.1; font-weight: 600; letter-spacing: .04em; }
   h1 span { color: var(--mark); }
