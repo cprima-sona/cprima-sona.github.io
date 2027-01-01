@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sona: Device as Code</title>
+<meta name="description" content="Open-source declarative management of iOS and iPadOS devices.">
+<style>
+  :root { color-scheme: light dark; --text: #1d2a30; --quiet: #52646c; --ground: #fbfaf7; --line: #d5d9d6; --mark: #a3341f; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #e8ecea; --quiet: #a3b1b5; --ground: #12191c; --line: #334046; --mark: #f08a70; }
+  }
+  body { margin: 0; background: var(--ground); color: var(--text); font: 1.125rem/1.6 system-ui, sans-serif; }
+  main { max-width: 38rem; margin: 0 auto; padding: clamp(3rem, 12vh, 8rem) 1.5rem 3rem; }
+  h1 { margin: 0; font-size: clamp(2.25rem, 9vw, 4rem); line-height: 1.1; font-weight: 600; letter-spacing: .04em; }
+  h1 span { color: var(--mark); }
+  .motto { margin: .5rem 0 2.5rem; font-size: 1.375rem; color: var(--quiet); }
+  dl { margin: 2.5rem 0; border-top: 1px solid var(--line); }
+  dl div { display: flex; flex-wrap: wrap; gap: 0 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); }
+  dt { flex: 0 0 11rem; color: var(--quiet); }
+  dd { flex: 1 1 14rem; margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1><span lang="hy">ՍՈՆԱ</span> · SONA</h1>
+  <p class="motto">Device as Code</p>
+  <p>Open-source declarative management of iOS and iPadOS devices. You write down how a device should be set up;
+     Sona compares, changes what differs, and checks the result.</p>
+  <dl>
+    <div><dt>Managed devices</dt><dd>iOS and iPadOS</dd></div>
+    <div><dt>Runs on</dt><dd>Windows; Linux planned</dd></div>
+    <div><dt>State</dt><dd>Early test version, not yet released</dd></div>
+    <div><dt>Licence</dt><dd>Apache 2.0</dd></div>
+  </dl>
+</main>
+</body>
+</html>
